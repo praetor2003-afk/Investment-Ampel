@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-28 15:01:39",
+    "last_updated": "2026-11-29 15:02:22",
     "global_fear_greed": 25,
     "usa": {
         "trend": -0.77,
@@ -35,7 +35,7 @@
     },
     "commodities": {
         "real_interest_rate": 2.73,
-        "copper_gold_ratio": 6.82,
+        "copper_gold_ratio": 7.57,
         "oil_trend": -6.29,
         "inflation_breakeven_5y": 2.16,
         "dxy_trend": 3.86,
