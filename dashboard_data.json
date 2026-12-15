@@ -1,45 +1,45 @@
 {
-    "last_updated": "2026-12-13 20:54:10",
+    "last_updated": "2026-12-15 00:30:47",
     "global_fear_greed": 24,
     "usa": {
-        "trend": -4.18,
+        "trend": -5.29,
         "macd": "F\u00e4llt stark",
         "yield_curve": 0.14,
-        "vix": 23.25,
-        "credit_spread": 3.76,
-        "rsi": 37
+        "vix": 24.61,
+        "credit_spread": 3.8,
+        "rsi": 34
     },
     "eu": {
         "trend": 1.8,
         "macd": "Steigt flach",
         "yield_curve": 1.19,
         "vix": 15.96,
-        "credit_spread": 3.61,
+        "credit_spread": 3.67,
         "rsi": 47
     },
     "japan": {
-        "trend": -8.01,
+        "trend": -6.94,
         "macd": "Steigt flach",
         "yield_curve": 1.07,
-        "vix": 36.58,
+        "vix": 36.61,
         "credit_spread": null,
-        "rsi": 40
-    },
-    "em": {
-        "trend": -9.34,
-        "macd": "Steigt flach",
-        "dxy_trend": 4.97,
-        "vix": 33.63,
-        "credit_spread": 1.94,
         "rsi": 43
     },
+    "em": {
+        "trend": -10.86,
+        "macd": "Kreuzt von oben nach unten",
+        "dxy_trend": 5.34,
+        "vix": 30.71,
+        "credit_spread": 1.96,
+        "rsi": 40
+    },
     "commodities": {
-        "real_interest_rate": 2.8,
-        "copper_gold_ratio": 1.66,
-        "oil_trend": -13.8,
-        "inflation_breakeven_5y": 2.09,
-        "dxy_trend": 4.97,
+        "real_interest_rate": 2.79,
+        "copper_gold_ratio": 0.14,
+        "oil_trend": -13.69,
+        "inflation_breakeven_5y": 2.07,
+        "dxy_trend": 5.34,
         "macd": "Steigt flach",
-        "rsi": 31
+        "rsi": 29
     }
 }
